@@ -4,7 +4,6 @@
 
 **An audit agent that proves whether a person's data is really gone, finds what survived, and plans the fix.**
 
-[![tests](https://img.shields.io/github/actions/workflow/status/G26karthik/ghost-data-still-exists/tests.yml?branch=main&style=for-the-badge&label=tests&logo=githubactions&logoColor=white)](https://github.com/G26karthik/ghost-data-still-exists/actions/workflows/tests.yml)
 [![Python 3.11](https://img.shields.io/badge/Python-3.11-3776ab?style=for-the-badge&logo=python&logoColor=white)](requirements.txt)
 [![License: view only](https://img.shields.io/badge/License-view%20only-b48cf2?style=for-the-badge)](LICENSE)
 [![HackerRank Orchestrate](https://img.shields.io/badge/HackerRank%20Orchestrate-1st%20of%204%2C650-2ec866?style=for-the-badge)](#the-result)
